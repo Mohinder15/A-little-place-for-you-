@@ -11,7 +11,8 @@
   const bytes=new Uint8Array(binary.length);
   for(let i=0;i<binary.length;i++) bytes[i]=binary.charCodeAt(i);
   const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
-  const page=await new Response(stream).text();
+  let page=await new Response(stream).text();
+  page=page.replace('</head>', "<style id=\"continuous-blue-to-red-background\">\nhtml {\n  min-height: 100%;\n  background: linear-gradient(\n    180deg,\n    #4b91f5 0%,\n    #657eea 24%,\n    #9275db 48%,\n    #c66bb5 70%,\n    #e95d83 86%,\n    #f04452 100%\n  ) fixed !important;\n}\nbody {\n  min-height: 100%;\n  background: transparent !important;\n  background-image: none !important;\n  background-attachment: fixed !important;\n}\n.hero,\nsection,\n.section-a,\n.section-b,\n.section-c,\n.section-d,\n.section-e,\n.scene-a,\n.scene-b,\n.scene-c,\n.scene-d,\n.scene-e {\n  background-color: transparent !important;\n  background-image: none !important;\n}\n</style>" + '</head>');
   document.open();document.write(page);document.close();
   const catTouchFollower = document.createElement('img');
   catTouchFollower.alt = '';
