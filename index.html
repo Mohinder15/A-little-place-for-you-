@@ -13,6 +13,30 @@
   const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
   const page=await new Response(stream).text();
   document.open();document.write(page);document.close();
+  const catTouchFollower = document.createElement('img');
+  catTouchFollower.alt = '';
+  catTouchFollower.setAttribute('aria-hidden', 'true');
+  catTouchFollower.src = 'data:image/webp;base64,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';
+  catTouchFollower.style.cssText = 'position:fixed;left:50%;top:50%;width:112px;height:auto;max-width:28vw;pointer-events:none;z-index:2147483647;opacity:0;transform:translate(-50%,-50%);transition:opacity .16s ease;filter:drop-shadow(0 5px 9px rgba(50,25,45,.25));will-change:left,top;user-select:none;';
+  document.body.appendChild(catTouchFollower);
+
+  const moveCatToTouch = (event) => {
+    if (!event.touches || !event.touches.length) return;
+    const touch = event.touches[0];
+    let x = touch.clientX + 68;
+    if (x > window.innerWidth - 48) x = touch.clientX - 68;
+    const y = Math.max(42, Math.min(window.innerHeight - 42, touch.clientY - 58));
+    const safeX = Math.max(48, Math.min(window.innerWidth - 48, x));
+    catTouchFollower.style.left = safeX + 'px';
+    catTouchFollower.style.top = y + 'px';
+    catTouchFollower.style.opacity = '1';
+  };
+  const hideTouchCat = () => { catTouchFollower.style.opacity = '0'; };
+  document.addEventListener('touchstart', moveCatToTouch, {passive:true});
+  document.addEventListener('touchmove', moveCatToTouch, {passive:true});
+  document.addEventListener('touchend', hideTouchCat, {passive:true});
+  document.addEventListener('touchcancel', hideTouchCat, {passive:true});
+
  } catch(e) {
   document.body.innerHTML='<p style="padding:24px">Please open this page in a modern browser.</p>';
  }
