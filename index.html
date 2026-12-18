@@ -16,22 +16,64 @@
   const catTouchFollower = document.createElement('img');
   catTouchFollower.alt = '';
   catTouchFollower.setAttribute('aria-hidden', 'true');
-  catTouchFollower.src = 'data:image/webp;base64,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';
-  catTouchFollower.style.cssText = 'position:fixed;left:50%;top:50%;width:112px;height:auto;max-width:28vw;pointer-events:none;z-index:2147483647;opacity:0;transform:translate(-50%,-50%);transition:opacity .16s ease;filter:drop-shadow(0 5px 9px rgba(50,25,45,.25));will-change:left,top;user-select:none;';
+  catTouchFollower.src = 'data:image/webp;base64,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';
+  catTouchFollower.style.cssText = 'position:fixed;left:50%;top:50%;width:100px;height:auto;max-width:26vw;pointer-events:none;z-index:2147483647;opacity:0;transform:translate(-50%,-50%);transition:opacity .16s ease;filter:drop-shadow(0 5px 9px rgba(50,25,45,.25));will-change:left,top;user-select:none;';
   document.body.appendChild(catTouchFollower);
+
+  let catTargetX = window.innerWidth / 2;
+  let catTargetY = window.innerHeight / 2;
+  let catCurrentX = catTargetX;
+  let catCurrentY = catTargetY;
+  let catFrame = 0;
+  let catTouchActive = false;
+
+  const animateTouchCat = () => {
+    const dx = catTargetX - catCurrentX;
+    const dy = catTargetY - catCurrentY;
+    catCurrentX += dx * 0.24;
+    catCurrentY += dy * 0.24;
+    catTouchFollower.style.left = catCurrentX + 'px';
+    catTouchFollower.style.top = catCurrentY + 'px';
+
+    if (Math.abs(dx) > 0.25 || Math.abs(dy) > 0.25) {
+      catFrame = requestAnimationFrame(animateTouchCat);
+    } else {
+      catCurrentX = catTargetX;
+      catCurrentY = catTargetY;
+      catTouchFollower.style.left = catCurrentX + 'px';
+      catTouchFollower.style.top = catCurrentY + 'px';
+      catFrame = 0;
+    }
+  };
 
   const moveCatToTouch = (event) => {
     if (!event.touches || !event.touches.length) return;
     const touch = event.touches[0];
-    let x = touch.clientX + 68;
-    if (x > window.innerWidth - 48) x = touch.clientX - 68;
-    const y = Math.max(42, Math.min(window.innerHeight - 42, touch.clientY - 58));
-    const safeX = Math.max(48, Math.min(window.innerWidth - 48, x));
-    catTouchFollower.style.left = safeX + 'px';
-    catTouchFollower.style.top = y + 'px';
+    let x = touch.clientX + 58;
+    if (x > window.innerWidth - 44) x = touch.clientX - 58;
+    const safeX = Math.max(44, Math.min(window.innerWidth - 44, x));
+    const safeY = Math.max(42, Math.min(window.innerHeight - 42, touch.clientY - 52));
+
+    catTargetX = safeX;
+    catTargetY = safeY;
     catTouchFollower.style.opacity = '1';
+
+    if (!catTouchActive) {
+      catCurrentX = catTargetX;
+      catCurrentY = catTargetY;
+      catTouchFollower.style.left = catCurrentX + 'px';
+      catTouchFollower.style.top = catCurrentY + 'px';
+    }
+    catTouchActive = true;
+    if (!catFrame) catFrame = requestAnimationFrame(animateTouchCat);
   };
-  const hideTouchCat = () => { catTouchFollower.style.opacity = '0'; };
+
+  const hideTouchCat = () => {
+    catTouchActive = false;
+    catTouchFollower.style.opacity = '0';
+    if (catFrame) cancelAnimationFrame(catFrame);
+    catFrame = 0;
+  };
   document.addEventListener('touchstart', moveCatToTouch, {passive:true});
   document.addEventListener('touchmove', moveCatToTouch, {passive:true});
   document.addEventListener('touchend', hideTouchCat, {passive:true});
